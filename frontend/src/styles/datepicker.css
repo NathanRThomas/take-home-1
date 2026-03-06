@@ -1,0 +1,58 @@
+/* Fix react-datepicker with Tailwind - ensure calendar displays correctly */
+.react-datepicker-popper {
+  z-index: 9999 !important;
+}
+
+/* Force light theme - color-scheme can make form controls dark */
+.react-datepicker-popper,
+.react-datepicker {
+  color-scheme: light !important;
+}
+
+.react-datepicker {
+  font-family: inherit !important;
+  background-color: #fff !important;
+  color: #1e293b !important;
+  border: 1px solid #cbd5e1 !important;
+}
+
+.react-datepicker__header {
+  background-color: #f1f5f9 !important;
+  color: #1e293b !important;
+}
+
+.react-datepicker__current-month,
+.react-datepicker__day-name,
+.react-datepicker__day,
+.react-datepicker__time-name {
+  color: #1e293b !important;
+}
+
+.react-datepicker__day:hover {
+  background-color: #e2e8f0 !important;
+  color: #1e293b !important;
+}
+
+.react-datepicker__day--selected,
+.react-datepicker__day--keyboard-selected {
+  background-color: #2563eb !important;
+  color: #fff !important;
+}
+
+/* Prevent Tailwind from breaking inline-block layout */
+.react-datepicker__day-name,
+.react-datepicker__day {
+  display: inline-block !important;
+  width: 1.7rem !important;
+  line-height: 1.7rem !important;
+  margin: 0.166rem !important;
+  text-align: center !important;
+}
+
+.react-datepicker__week {
+  white-space: nowrap !important;
+}
+
+.react-datepicker__day-names {
+  white-space: nowrap !important;
+}
